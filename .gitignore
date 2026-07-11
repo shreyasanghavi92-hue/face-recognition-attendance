@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Uploads
+backend/uploads/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build
+frontend/dist/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Flutter
+face_verify_app/
+
+# Test files
+test.jpg
+test_mysql.py
+upload_embeddings_mysql.py
